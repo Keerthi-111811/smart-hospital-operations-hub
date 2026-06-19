@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+  <sys_script action="INSERT_OR_UPDATE">
+    <sys_id>81611b9047650710043b995b116d4332</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <sys_update_name>sys_script_81611b9047650710043b995b116d4332</sys_update_name>
+    <abort_action>false</abort_action>
+    <access>package_private</access>
+    <action_delete>false</action_delete>
+    <action_insert>true</action_insert>
+    <action_query>false</action_query>
+    <action_update>false</action_update>
+    <active>true</active>
+    <add_message>false</add_message>
+    <advanced>true</advanced>
+    <change_fields>false</change_fields>
+    <client_callable>false</client_callable>
+    <collection>x_1800256_smart_0_equipment_request</collection>
+    <condition/>
+    <description/>
+    <execute_function>false</execute_function>
+    <filter_condition/>
+    <is_rest>false</is_rest>
+    <message/>
+    <name>Auto Assign Equipment Request to Ward Ma</name>
+    <order>100</order>
+    <priority>100</priority>
+    <rest_method/>
+    <rest_method_text/>
+    <rest_service/>
+    <rest_service_text/>
+    <rest_variables/>
+    <role_conditions/>
+    <script><![CDATA[(function executeRule(current, previous) {
+    // Find a user with ward manager role
+    var grUser = new GlideRecord('sys_user_has_role');
+    grUser.addQuery('role.name', 'x_1800256_smart_0.hosp_ward_manager'); 
+    grUser.setLimit(1);
+    grUser.query();
+
+    if (grUser.next()) {
+        current.assigned_to = grUser.user; 
+        gs.addInfoMessage('Request automatically assigned to Ward Manager.');
+    } else {
+        gs.addInfoMessage('No Ward Manager found. Please assign manually.');
+    }
+})(current, previous);]]></script>
+    <sys_policy/>
+    <template/>
+    <when>before</when>
+  </sys_script>
+</record_update>
