@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_hub_flow action="INSERT_OR_UPDATE">
+    <sys_id>f13fe30f98f3477c96b08a9c692359c0</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <sys_update_name>sys_hub_flow_f13fe30f98f3477c96b08a9c692359c0</sys_update_name>
+    <access>public</access>
+    <active>false</active>
+    <annotation/>
+    <category/>
+    <description>Handles equipment request approval workflow with Ward Manager approval</description>
+    <flow_priority>MEDIUM</flow_priority>
+    <generation_source>fluent</generation_source>
+    <internal_name>equipment_request_workflow</internal_name>
+    <label_cache>[{"name":"static.bb47291447e5c310043b995b116d4327","label":"static➛bb47291447e5c310043b995b116d4327","usedInstances":{"62556992-15ad-48de-892b-dcb3ac80e2fb":["approval_conditions"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_1800256_smart_0_equipment_request Record","type":"reference","base_type":"reference","usedInstances":{"62556992-15ad-48de-892b-dcb3ac80e2fb":["record"],"32246356-f914-4e8f-9131-0dcf8e1129ba":["record"],"539b145f-7103-4222-b498-2ba5543ffba9":["record"]},"attributes":{}},{"name":"62556992-15ad-48de-892b-dcb3ac80e2fb.approval_state","label":"62556992-15ad-48de-892b-dcb3ac80e2fb➛approval_state","type":"choice","base_type":"choice","usedInstances":{"ca74c67f-d0ab-491b-8a66-6fa7182c31db":["condition"]},"attributes":{}},{"name":"Created_1.current.requested_equipment","label":"Trigger - Record Created➛x_1800256_smart_0_equipment_request Record➛Requested Equipment","type":"reference","base_type":"reference","usedInstances":{"cd9bab91-5972-42ef-8187-a427a198a6d1":["record"]},"attributes":{}}]</label_cache>
+    <name>Equipment Request Workflow</name>
+    <run_as>system</run_as>
+    <run_with_roles/>
+    <show_draft_actions>false</show_draft_actions>
+    <status>draft</status>
+    <sys_policy/>
+    <type>flow</type>
+    <version>2</version>
+  <version_record/>
+    </sys_hub_flow>
+  <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f13fe30f98f3477c96b08a9c692359c0^sys_idNOT IN51c4c0376d564367a2774b1b854e5b59"/>
+  <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>51c4c0376d564367a2774b1b854e5b59</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <category/>
+    <comment/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <name>Created</name>
+    <trigger_definition>798916a0c31322002841b63b12d3ae7c</trigger_definition>
+    <trigger_inputs>H4sIAAAAAAAAA71WUWvbMBD+K0JPG3iQDjZG3rZ1g0C3wtpuD6UIxTonYsoplc5JTcl/H3LsRHacplncPhmf7LvvvvvuTrePnJyeTMCN0JPEFK4KP1J8yHnCjRyD4UN+LccGeMI1EjiU5rqYAx9yCmaBchbOFMwBFSCtf02nVqdwoT3x4e1dwmcSlSTrCj4kl0PCrVPg+PBsMEh46aLyxxO+kCYP7w/i7NNg8P7DR+Fn0pEYCLjP9XwGSMLBfQ6eQmDt50YWv//np+8aTJWrT52e0+eU9AL4MJPGQ8hCG+UA1znMpZMzoAD7kVMHB608mvStVslzuP6VI7tE9u2BAp2KlT/7XfLXBB8g/pFnNS+BdZ7w7CKKY5GluXOAxCQqBnVMqmNmo5mcwNpxdgUGUgK1YSe78fHbD+29xkllCNlugpeW3eimiCHUtJ0StKm06qMOqbkchUVRZxyJrobaklXLfLpwNvXbi+igIiSR0+OcwAe/Ui2CpFRd69URgvszBWRX4L224UkUKD1ZcmNL03bRM+vYF0tTNgq+ZclaKb6fFt/FtgpNnypEi0JvQ8TQLoMWa3x7oPSI5Dkobjw41j+MYzpkOQUUfiOHRbOurQ5pWl+mQVqAniHh/nokM3bJRnh6W0gsdroi+NbIJBYstUjwQD2qbSzTvxNnc1T74m6/YG8UZDI39LbP8W8dPA2g+cUryTsEFxpjZcdMtfXdcfYyKt/i6tZfP5r+alFpWg+UtqLrI3/UxW4/22kUq+Z6l+FeeY1T6EDRxUKT16VE8oKskEqJyN3mKjWzCsx5xE7FudA4z8nzVcSdsBhdDHMPIqI1+Dt2WZfbobdN3TWSrCvHUe7B9TgKLIKwWefS0xmrCADFxgWjKbDMGmOXGicljn4vA6EobTDnlqEl5l4FztGrOATt2Mfr6rWaqWF8wW3cwnRIqD3fWUvvpZ53emBitAJh1md9DLFmypXjPqZZ6SPK8nA1Grk9Be9Jwg7W4u4f3dHmmR4QAAA=</trigger_inputs>
+    <trigger_outputs/>
+    <trigger_type>record_create</trigger_type>
+  </sys_hub_trigger_instance_v2>
+  <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f13fe30f98f3477c96b08a9c692359c0^sys_idNOT IN6255699215ad48de892bdcb3ac80e2fb,cd9bab91597242ef8187a427a198a6d1,32246356f9144e8f91310dcf8e1129ba,539b145f71034222b4982ba5543ffba9"/>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>6255699215ad48de892bdcb3ac80e2fb</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <action_type>f8f2e9920b10030085c083eb37673abd</action_type>
+    <action_type_parent>f8f2e9920b10030085c083eb37673abd</action_type_parent>
+    <active>true</active>
+    <comment/>
+    <display_text/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <generation_source/>
+    <order>1</order>
+    <parent_ui_id/>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>62556992-15ad-48de-892b-dcb3ac80e2fb</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA63PzWqEMBDA8XeZsyzG1bV6k75Bob0sS4jJFFJizCYTqYS8e6mHYlkKHnqeD37/awIrJoQehHN+XoThcrZKk55tgAIWYeL3dNimGF7wAyWFwa6v15QCCdLyNI51W3Wsrlts5JmVZX0eu64ZGbuo+ly1Od+gAKWDM2J9+7+PQXrtaJCkF4T+XZiABTjhxYSEHvoEtLpfbT4aDJBz8ZNNYjS4C/3k7Kksq+bCwyQ88ZLjPWo3oSXu8R4x0GPLsaPD3M3EN+Ce6lHOXu2sKT17FISKs5OM3qOlnB91f60d9qhZxq1FK8j59gV1/DyENAIAAA==</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>cd9bab91597242ef8187a427a198a6d1</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <action_type>f9d01dd2c31332002841b63b12d3aea1</action_type>
+    <action_type_parent>f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+    <active>true</active>
+    <comment/>
+    <display_text/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <generation_source/>
+    <order>3</order>
+    <parent_ui_id>ca74c67f-d0ab-491b-8a66-6fa7182c31db</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>cd9bab91-5972-42ef-8187-a427a198a6d1</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA5XQwWoCQQwG4HfJeZG10CILPUjpA/TiRWqIMykMzKxjkhFlmXeXVRCrPWyP+flDPrIeoKfE0IHRNjJehgYOFMsYHnG+aNuX1zfURGLYIu9LyIl7gwZ80BzptJpUVich29JZODB0PxSVG8gklNhYoBvATvkBUmtz8wm7nfg72zB8CJOxx/nMFRHubSa8L6xjdjtd67P0P6uT3X7nyriFwf+CX7x6B1cjK/oeeizKm8+vZ98fjenv45QjGeP1XK3fZ/n9icDkAQAA</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>32246356f9144e8f91310dcf8e1129ba</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <action_type>0d8dd9f10f11101051218e8ebc767e27</action_type>
+    <action_type_parent>0d8dd9f10f11101051218e8ebc767e27</action_type_parent>
+    <active>true</active>
+    <comment/>
+    <display_text/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <generation_source/>
+    <order>4</order>
+    <parent_ui_id>ca74c67f-d0ab-491b-8a66-6fa7182c31db</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>32246356-f914-4e8f-9131-0dcf8e1129ba</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA5XQwWrDMAwG4HfROQwnXUKT29g77DKGUWUZDInjynJpCXn30h5GtzLIjvrRD5/0uUDEiWEAxcPI9j5UcMKx3MKzrffGNG1n84Si1lg+lpAmjmqFj4WzQgUu5DTi5eNfpUwSkr6RhhPD4HHMXEFCwYmVBYYF9JJ+wda1+vYK0yzuwbos78Ko7Gz9QkWEo67rs+6vtc0eN1O53xLcD1CcNfhAqGGOD6x+17QN1r05NP6Va+x96/e+7YiR+s7snoUbGpuxwp6FI91+93UFGoCbH+0BAAA=</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>539b145f71034222b4982ba5543ffba9</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <action_type>0d8dd9f10f11101051218e8ebc767e27</action_type>
+    <action_type_parent>0d8dd9f10f11101051218e8ebc767e27</action_type_parent>
+    <active>true</active>
+    <comment/>
+    <display_text/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <generation_source/>
+    <order>6</order>
+    <parent_ui_id>65947fb4-8cba-47c5-9b61-16d151b196e0</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>539b145f-7103-4222-b498-2ba5543ffba9</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA5XQwWrDMAwG4HfROQynsbMmt7F32GUMo9gKGBLHleWyEvLuoz2MbmWQHfWjHz7pfYWIM0EPgsNE9jZUcMapXMNPWx+VOpjW5hlZrLJ0KiHNFMUynQplgQp8yGnCy9u/StlxSPLiJJwJ+hGnTBUkZJxJiKFfQS7pF2zbqm8vk1vY31nX9ZUJhbytn1xhpijb9qj7a223xy+u3G4J/gcoLhLG4FDCEu9YWh2wU6rVz63RjVFKN0PXmaGuW68bc3wU7mjsxjKNxBTd9XcfX0ngOAbtAQAA</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=6255699215ad48de892bdcb3ac80e2fb"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=cd9bab91597242ef8187a427a198a6d1"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=32246356f9144e8f91310dcf8e1129ba"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=539b145f71034222b4982ba5543ffba9"/>
+  <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f13fe30f98f3477c96b08a9c692359c0^sys_idNOT INca74c67fd0ab491b8a666fa7182c31db,65947fb48cba47c59b6116d151b196e0"/>
+  <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>ca74c67fd0ab491b8a666fa7182c31db</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <comment/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <logic_definition>af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+    <order>2</order>
+    <ui_id>ca74c67f-d0ab-491b-8a66-6fa7182c31db</ui_id>
+    <values>H4sIAAAAAAAAA63QwWrDMAwG4HfROSlr1pQk0EOOvZddRhmKrbSijm0sJ6UYv/sI7aAPsJv0/UICJXBz9HOUk+tF+GKh+z4XsGBgHAzJs9WkWNjZ02pHu86/gofFidU73V24jcbd343/6gQWJ4IOlLOaIzsL6zEzr5bSvqrrfdtW5bZGXe4aTWXTVkOp1fCJqvmgahw26H1wC5ofiRgp58MTSEMBmsUbfHz930Z1ZaMDvf7iMeBEkQJ0KRcgKrCPvYq8EHQjGqF8zr+FC5tOVAEAAA==</values>
+  </sys_hub_flow_logic_instance_v2>
+  <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>65947fb48cba47c59b6116d151b196e0</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <comment/>
+    <flow>f13fe30f98f3477c96b08a9c692359c0</flow>
+    <logic_definition>1f781bf3c32232002841b63b12d3aee6</logic_definition>
+    <order>5</order>
+    <ui_id>65947fb4-8cba-47c5-9b61-16d151b196e0</ui_id>
+    <values>H4sIAAAAAAAAA6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRKkssykxMykkthnBTUpMzizPz80JAYp55IPVQicq8xNzMZGSh8vyi7LSc/HJksUw4uxYAKGKfk3EAAAA=</values>
+  </sys_hub_flow_logic_instance_v2>
+</record_update>
