@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
+  <sys_script_client action="INSERT_OR_UPDATE">
+    <sys_id>057acb9147290f10043b995b116d432e</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <sys_update_name>sys_script_client_057acb9147290f10043b995b116d432e</sys_update_name>
+    <active>true</active>
+    <applies_extended>false</applies_extended>
+    <description/>
+    <field/>
+    <global>true</global>
+    <isolate_script>true</isolate_script>
+    <messages/>
+    <name>Prefill Ward from User Department</name>
+    <script><![CDATA[function onLoad() {
+    
+    // Only run on new records
+    if (g_form.isNewRecord() === false) return;
+    
+    // Use GlideAjax to fetch user's department from server
+    var ga = new GlideAjax('x_1800256_smart_0.UsrDeptAjax');
+    ga.addParam('sysparm_name', 'getUserDept');
+    ga.addParam('sysparm_user_id', g_user.userID);
+    ga.getXMLAnswer(function(answer) {
+        if (answer && answer !== 'null' && answer !== '') {
+            g_form.setValue('requested_by_ward', answer);
+        }
+    });
+}
+]]></script>
+    <table>x_1800256_smart_0_equipment_request</table>
+    <type>onLoad</type>
+    <ui_type>10</ui_type>
+    <view/>
+  </sys_script_client>
+</record_update>

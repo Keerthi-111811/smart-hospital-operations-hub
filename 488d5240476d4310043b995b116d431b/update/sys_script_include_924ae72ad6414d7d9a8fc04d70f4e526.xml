@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+  <sys_script_include action="INSERT_OR_UPDATE">
+    <sys_id>924ae72ad6414d7d9a8fc04d70f4e526</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <sys_update_name>sys_script_include_924ae72ad6414d7d9a8fc04d70f4e526</sys_update_name>
+    <access>public</access>
+    <active>true</active>
+    <api_name>x_1800256_smart_0.UsrDeptAjax</api_name>
+    <caller_access/>
+    <client_callable>true</client_callable>
+    <description>AJAX processor to get user department and map it to a ward choice value</description>
+    <mobile_callable>false</mobile_callable>
+    <name>UsrDeptAjax</name>
+    <sandbox_callable>false</sandbox_callable>
+    <script><![CDATA[var UsrDeptAjax = Class.create()
+
+UsrDeptAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    getUserDept: function () {
+        var userId = this.getParameter('sysparm_user_id');
+        if (!userId) return '';
+
+        var userGR = new GlideRecord('sys_user');
+        if (userGR.get(userId)) {
+            var deptId = userGR.getValue('department');
+            if (deptId) {
+                var deptGR = new GlideRecord('cmn_department');
+                if (deptGR.get(deptId)) {
+                    var deptName = deptGR.getValue('name');
+                    // Map department name to ward choice value
+                    var wardMap = {
+                        'Ward 1 General': 'ward_1_general',
+                        'Ward 2 ICU': 'ward_2_icu',
+                        'Ward 3 Emergency': 'ward_3_emergency',
+                        'Storage Room': 'storage_room'
+                    };
+                    var wardValue = wardMap[deptName];
+                    if (wardValue) {
+                        return wardValue;
+                    }
+                }
+            }
+        }
+        return '';
+    },
+
+    type: 'UsrDeptAjax'
+});
+]]></script>
+  </sys_script_include>
+</record_update>
