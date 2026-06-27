@@ -1,0 +1,946 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=597000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>urgent_request_escalation_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.state","label":"Trigger - Record Created➛Equipment Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1800256_smart_0_equipment_request","column_name":"state","choices":[{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":-5.0,"label":"Pending","selected":false,"used":false,"image":"","rawLabel":"Pending","missing":false,"reference":false,"value":"-5"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":1.0,"label":"Open","selected":false,"used":false,"image":"","rawLabel":"Open","missing":false,"reference":false,"value":"1"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Work in Progress"}},"sequence":2.0,"label":"Work in Progress","selected":false,"used":false,"image":"","rawLabel":"Work in Progress","missing":false,"reference":false,"value":"2"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Complete"}},"sequence":3.0,"label":"Closed Complete","selected":false,"used":false,"image":"","rawLabel":"Closed Complete","missing":false,"reference":false,"value":"3"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Incomplete"}},"sequence":4.0,"label":"Closed Incomplete","selected":false,"used":false,"image":"","rawLabel":"Closed Incomplete","missing":false,"reference":false,"value":"4"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Skipped"}},"sequence":5.0,"label":"Closed Skipped","selected":false,"used":false,"image":"","rawLabel":"Closed Skipped","missing":false,"reference":false,"value":"7"}],"usedInstances":{"f5f38f21-be15-44ab-ab33-060bc63fc30e":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Equipment Request Record","reference":"x_1800256_smart_0_equipment_request","reference_display":"Equipment Request","type":"reference","base_type":"reference","usedInstances":{"be609a56-1e1e-4e0c-8f80-71a0bfd9fdfc":["record"],"bd6cb98c-66a3-4eb5-8a54-a7b74d175c06":["record"],"539dfebf-2eb6-43fa-9d93-1d56cce629aa":["record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>80d4bfc4473dc390043b995b116d4353</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Urgent Request Escalation Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>b0d4ffc4473dc390043b995b116d4303</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:41:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3d823f80473dc390043b995b116d4308</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Urgent Request Escalation Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_hub_flow_3d823f80473dc390043b995b116d4308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:49</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>95d4ffc4473dc390043b995b116d43ae</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=3d823f80473dc390043b995b116d4308"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3d823f80473dc390043b995b116d4308"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1800256_smart_0_equipment_request">urgent_request=true<item endquery="false" field="urgent_request" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b0d4ffc4473dc390043b995b116d4303</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:49</sys_updated_on>
+        <table>x_1800256_smart_0_equipment_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>3d823f80473dc390043b995b116d4308</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:49</sys_created_on>
+        <sys_id>f4d4ffc4473dc390043b995b116d4304</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:49</sys_updated_on>
+        <trigger display_value="">b0d4ffc4473dc390043b995b116d4303</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=3d823f80473dc390043b995b116d4308^sys_idNOT INf4d4ffc4473dc390043b995b116d4304"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3d823f80473dc390043b995b116d4308"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3d823f80473dc390043b995b116d4308^sys_idNOT INc2823f80473dc390043b995b116d430a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3d823f80473dc390043b995b116d4308</id>
+        <name>Urgent Request Escalation Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:41:48</sys_created_on>
+        <sys_id>c2823f80473dc390043b995b116d430a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:41:48</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c2823f80473dc390043b995b116d430a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3d823f80473dc390043b995b116d4308^sys_idNOT IN59a2ff80473dc390043b995b116d4359,e1a233c0473dc390043b995b116d43bf"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</model>
+        <model_id>3d823f80473dc390043b995b116d4308</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_3d823f80473dc390043b995b116d4308</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:42:18</sys_created_on>
+        <sys_id>59a2ff80473dc390043b995b116d4359</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=59a2ff80473dc390043b995b116d4359"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</model>
+        <model_id>3d823f80473dc390043b995b116d4308</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_3d823f80473dc390043b995b116d4308</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:42:19</sys_created_on>
+        <sys_id>e1a233c0473dc390043b995b116d43bf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e1a233c0473dc390043b995b116d43bf"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3d823f80473dc390043b995b116d4308"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3d823f80473dc390043b995b116d4308"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3d823f80473dc390043b995b116d4308^sys_idNOT IN05a2ff80473dc390043b995b116d438b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:42:17</sys_created_on>
+        <sys_id>05a2ff80473dc390043b995b116d438b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYW2/iOBT+K1GediRGyoVr32ZoR1up20qU2X3oVpET22BtcBjHScuM+t/3ODdCLhQKdOhLVeyD/Z3Pn79zzMMv3Ucu8fULfYpcn+gdnXFJBEf+dLUkMCzVsMPRQs0tEMdIBmKlX0gRkY5ORbCYksXSRxKCKfJDGAwEJkK/MDt6jPyI3K/CawwrwfeTZbI19WwaPj875tAwrF7fCRdISMdwyI+ILReES0fAvySUEI1ZCPus/s6+dJWHaJMixJszHwvC9YuHx46+RAL2kwrLr8qUhOScjcy12zRFpqB61EMjixiebdqWBdCGXdPt265pYRsRw4C4Km2V1GQDe2teyLMkHBNcUFYjVhCE77i/KiLmcC4piQv0HLKfsPrQUHGUQFYeSeeKj07GVjrszQPmkbulZAFPR1Kc6WTgRwt+m+JXPBOKIl/mPMNIFMJ6ZKkgKxAZIno/D54m+YbfGE+yyyb9wEN+8QlJKZgbSRKqo6DMh0NxUm7CIBIJ+snV+G5y6fzzZTr+82riTK7up5Pr8fTqUn9J8nJ+RGrFFGGGxUnTeSnE8Y0RXx0gjxYuoOnooSfYUn7xJItzgb501qIfBxyzhJWa8L18KtwUfp79NuUbRqv2vdKOuf4jMStJ/d/IMGysZPBmRY/L2BNF9/sIYYJaFO3SkqLLnDSAlg30lPPepu1sZBdxdw3jN8k7c7a3qnsRYOJfrpfTYXI2A70zvoykYusJcRk6MnAQxk6JRxUKmF6Te5pbXfOvq11EHJZwihOqaz4hsmD0hoGrXjzAjb1X0kyO4TPYF83JS3aAcHqT7TCJuBbAycIfzYuEUPacWyK9XqBZRjks6BNPllRCv4flT3+xMGR8VkqiDUN2USoQit1BfFqecAolPBDL4zHtoH4kcYXbStl7uyfkZ5v4gWlS6hJqGQPlBqZhu9Q0BkYPUWwbhmeV/KAOsRW7rMjoJL6wnyuEiYD9HfRZJT4Db5Rv0E7iijeVmZOghJOZz/g40MwjQbMUtIqJ2nu5aCHWdPhyU7PbUjtyb4FwjOAbeFczVQE7uCb1gycw8MMd00XefzMRRBxXPUttoTGurSO0PzI6P53OPWkgyHY8mxHn5JvrQ8lljfjqZI5pU9MdkS4xwCht8Ei3Nxq5HrIoHfQHxDIrjrkG14j4QzjlK5KMmzTd5pqNcoqbVLiHXx4AsOadewM83DUzuTZ6Zjr3MdzxaU64A1CF47PkHV4xyZnPMMnnjusBta3j9a0/lg/cZEmp3elw5PXMwcAbwBsKXIB2iYvMrtVDo0HfHvYqLlCDtw26bGDrXV5W4SpMgLQ4xPd06rx+RDillEMipSpcB1d7Du1xsgRK9yyVWHVKWuI7gdBuA/75eh2n3ROonMlr+0RlfxdQ6ti1d0XlBnJea0MAyVcY30CimtsWzs7udVdRVLyZ64led6Q77I2o3exSdNTkUmuI7eDPvmvZ8VbFrfezqX3Z9VbEjZertd94g7Ar4ik3Ils6pWORYh6dFOt0pNgHd2f5DW190r4F7AeqgklrcsRSqCAQJ6Blh78MNJjQYE+NUS37pZRgzV1pck6AYR+6cthfU2AOtfYtlaeOrND3b8WVvgJqBRGGtaxhO79aV9HNe7zNCR6gXs9u6cpH1bd5E8xXsjj7yrf3TYqbLubW8rffutU1GwtgScibOtmxtB016+b6dljWjRXutawPr13bflloQHGmVenxf1+4vsOfIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3d823f80473dc390043b995b116d4308^sys_idNOT IN63e3bf44473dc390043b995b116d43a9,6f93bb80473dc390043b995b116d4353,d5a4f7c4473dc390043b995b116d432c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
+        <action_type_parent display_value="Send Notification">7eda5d710f11101051218e8ebc767ec1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:47:55</sys_created_on>
+        <sys_id>63e3bf44473dc390043b995b116d43a9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <ui_id>bd6cb98c-66a3-4eb5-8a54-a7b74d175c06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/8WW207jMBCGX6XKdVPFSdqk3KEFJCQWJBb2BiHLscfFknPAcQrdqu++4zQ9QgEh2L2rx/Z4/n/81bmbe0p4R14sUiHGkgSSEBKQYEhCkkIKGU9GCYSp1/cKlgOuNMBLI3A8Zbpxgfn8hwFmQVAy4I0xUNjFAueFqivNZr+7ZRjhD0oLnPeO7u77XsUMZrRgvKP53pSdVUA1y0DjxpOSNzkm7Z2fYI6PVrvafb0qd798dwaORZedKhfEKVcP6XvwbKEQgKdJpmvoezkrBLOlma0jqFpcFXoTeFCFXSrN2XOt/mD+KHTrJKA03rmwHtLOoZU5peJwVVlVFsuIZZleOVfqJi8ulxKctyBZo+2Wt02N+aByNbsirGmwIPnroXy6Xp13popWXVetLjnT6xGz1qissVC7djTqBu25eLUDoKE1LGdVpYoJrUw5VW1iLDMfTDQOBlKXT1hPrSbFgHGnaYDuscEZxk/a8G9mlBP4E9Pg5n535ouWNOq2UI8NnLvGCxIk0TjgfhIOIz8OOPOzVGQ+y0I5jONROsqIt2g9po+Nk7d0q/OFtta2vtL2PuDSmhtV2WOscQqdG4t+R0VK3rpnUbi5Vls5N2Q8U5IGQTgc0TpnxtKAwmOjqlabwZ9Q25ecnK6W9K7XSz4Hzo2rqXe5rOmjenY2H9DXobMT68gJv4ycNPg/5HQVfRE6Oz34dnJ2OrIDDs+yTGYw9knGuR8nkPppyBIfhgGPZBgFQSLfBec9XOK3r9fWI1KUVknFWduyDTCQjEiUBEGcRIIj50EcZePxMCNkJOIoHL+k5dZMtlDpndbYmDZr71iD+Tw7686vn5z3ta32Xu6Ke11yx5DZOqdDKHoboeU/+2fennpWw9Q1E3KmNF1ergNY7Wk4jNihpDvcMSmBuy8EqUALvEy03fMPHrId1xEQzLYG5uKVXn87otsNr8HSzgDqElBZmpy5NrZa9hmOxwSSKEz98ShEhiEa+pmIIp8g0wAMZCi+4vG7/wvQvhvIFAoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=63e3bf44473dc390043b995b116d43a9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:46:33</sys_created_on>
+        <sys_id>6f93bb80473dc390043b995b116d4353</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <ui_id>be609a56-1e1e-4e0c-8f80-71a0bfd9fdfc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UUW/aMBD+KyjPUZQQQJS3aRRpD2slNvWlqyzHPsCSE7u2Q2GI/75z4lBatg5VSNWk5Sl3vvvu+86ffL+LBI8m0QB4ml1lI5Zned5P0/54kBWjvMj6PKcAWRRHFS0BKw0wZTjGayprn9jtPhugDjjJElYbA5Xb7/GcC6sl3d6FMsywlZAcz6PJ/UMcaWoQ0YGJJrtXR26rgUhagMTGqWJ1iaC9L1PEOJdt1z3v6L6m72dgzAM6ET6JR55PlsYRbBxUHHDcgkoLcVTSilOnzDaaOFNjAlXz20puDxUrUblWaUk3VvxE/EHq6xaA0ljYwiEkYUPdcpRgcKudUFWbcbSQ3eaUrMvqppXgdwsLWkt3tNvaIh5oT9mTaBkuvq3U07ybNxNVoy6wlYpReYioc0YUtQPrrwMkNEspqdaiWhJt1Fo0zUilTJYSg2Qh1RPOtGJZJZR53gkuiCYzzE+b9B01wov4ijDYvG/Ek8faz21lBMKk0dwIJs1FYallRmj3CYHXEGju42DXYviWAdjV830fYT5bdkOyMTYNR8SW1DiSEnishW4kG/wF604NfN2V9OaHkvc5+rvn1LtpOZ2r50XzH/QFT7/IBUsPL2bp8QdZOjD6xzz9Nyen/TefsqObbsxrj1ysjVBGuO2POk1znp069rTgnX6FEmEd9Frg+GzmHcBMgOT2N1I6w4YBZB0GHN7hi7k2G6XN9/85vuBz/PALoVooOT8IAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6f93bb80473dc390043b995b116d4353"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:02</sys_created_on>
+        <sys_id>d5a4f7c4473dc390043b995b116d432c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <ui_id>539dfebf-2eb6-43fa-9d93-1d56cce629aa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9FUJnV5C8wfEtSGqghyaF2+aSBAQtjm2iFKlw8VLD/96hRDlO0qZBELQoUJ3E4SzvzTyS17tE8GSc9IFn+Uk+LHp5r9fNsu6on8+GvVne5T0GkCedRLES0NNAoQ3H9YpJHwy73ZkB5oDTPC28MaDcfo/7XNhKsu1VdENLsRSS434yvr7tJBUzmNGBSca7R1tuWwGVbAYSA8914UtMSj6cY46Xom2jpy3cx/BDDVzzmJ2KYMStgCfPOglsHCgOWG7OpIVOUjLFmdNmm4yd8WhA1vxSye3BYymUa5iWbGPFd8zfz4LfHJBaEbtwWNLYobY5WhRwWTmhVWNxbCbbzmnpS3XRUAi9hTnz0h311lvMB1WAHEA0COefl3o9betNhKrZRbRSF0weVsw5I2begQ3jAAl1U0pWVUItaGX0StTBCKVMFxIX6VzqNda0YqFSVgTcKTaIpRO0n9fmK2ZEIPER02DwviZP73yo29CIgGnNuSZM60Ghqy2MqNwpJl5BhLnvRLnOBs8JoDi5n/dRznvJbmg+wqDBkNqSGUczCndeVDVlg79g3VMBv29dyPTg8jpFfwmYyEWD6aV8HgT/gl/U9ANblPTgzSQ9+kuSjoj+MU3/TslZ99mr7GjStXjtkYrX2nyjSiO9G59lPX7qnX4HFjsQbuMx+WoWQa1R0AQ98d9quQJO1sLhaEk+IKVQoUMp+WSENsJtia8WhqFMiNPkDC0CM6ZPz8OfLv/KswZlFQCRBnbnxV1vE0wESG5/Mob2sMUCdBULHN6QNztx+TCrv/9PyRs+Jbc/ALETj9T7CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d5a4f7c4473dc390043b995b116d432c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3d823f80473dc390043b995b116d4308"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3d823f80473dc390043b995b116d4308^sys_idNOT IN2823fb80473dc390043b995b116d43ec,aad2b7c0473dc390043b995b116d4396"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fbc47fc4473dc390043b995b116d43e7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:44:26</sys_created_on>
+        <sys_id>2823fb80473dc390043b995b116d43ec</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTWsbMRD9K6nOy7IfsWlyCymBQptAE3JpwzIrzdqiWkmVtHZc4//e0X44pnGoKT32tnqjmXnv6bFbZrpgu+AfzJX3cqHZ5denhEkdMfreMinYJWsyaPILnvOymJdFlhXvz/N6XtZ5IUpAKFnCNLRIN7nRQgZpdNUDCVuB6mLh1oQzblqrMERYSG8VbB6PV/lSKuFwZGPB0ayAjl1ufyuFjcVKQY2KhtwHJ/WC2k/lPDVeT6TPPvXI22riPsL9tMk4EWnlWcLwOaAWSKsbUB4T1oIWEIzb7BGHIO60egGWUgcax+LlZy9/0uxiNosXGySNHIfi/liNtg0wXxrJ8c5GggMSoFZjDzeqa/XtoCMajg10KkyGE9J5moc2ko4sRkrN/dKsv0wLb6TuBY5FZTio/QkC2VB3AX18GFTY0qCqBWvJnMo6s5J9M3Fp04WiQ9oos6alMWkp8Eg8JY8gvSH8Qw8/gpNRxWcaQ80DzRq85FWfShoXHEnY9bZUP7pIaBA4SqkGN+iC507acEV7Vjiy3iVjpC9g1szybHY8HufzIyE4SPN2e02PGVBUeco7R16F1AcCdrt337osK0X5OuSnNf2L7J8g7lX2jwt+I/DFHwIfn+jEvGdZ9j/wh4GXvhqCO2rrl/913p9iaIcNfsiNQC49EXmI2MfpTx8LGwqA5IfQ2rjvUcILtvsFBRvXvDMGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">37c47fc4473dc390043b995b116d43e4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:43:12</sys_created_on>
+        <sys_id>aad2b7c0473dc390043b995b116d4396</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:45</sys_updated_on>
+        <ui_id>d659e67b-6189-470b-a2ac-e26a3edf2922</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW4+bOhD+K4jnNAdDIJu8Vd1W6kNPj9poX6oKGTMk1nGAY8xu09X+99rGXDaBhN3N9nJaKVLCjD3zjeebwZNbOytFXopilb0sCrpO7eWnzxObpkomf9/aNLaX9mwx9/wLNJt7joc8x4kCBEEwmwdREuD5hW9P7BRvQa6MS44FzdJQ7HKQ4mvMSiWHLzmjhIqwXiB1MS1yhndXZslrs8TqLCEbymIOBlaOufQigNvL2z2VchcyHAGTll5tMkqU97Hg642XxrO1qtAPBKW/lhKBcZPxWGFCjjORgQpIY5COE8wKmNhbnMZYZHzXSDjg+H3KWsGGpkLas9XiLwX9Ko3PHLUuARkggUrXPIbm4CpxhaJKVh1H31Eey4QJwLmbtDY+AJPqa+izwY2uxwbq2vgHOIFU4HWvlbzR9thx72RWY0hwycSr84WIzhCie6YQPRVilb73uVYtbU/RC0fM5JxkrNymf1c0tJsDuTpWVdWSy9PFVRYSFeSKrop/hozJx01286Hm2huaaqxGyTKCWfOEheA0KoVKza0NDLbSULjFeU7TdZjz7JrqzTKM7XTN5MM0YdmNdKpazRQTBWQqqwNP30j5pRZfYU7VAbyTZuTmO0388L9S+a2OwCAO9YGpBQXhNBcvicqXAadSpKs/SlAcoABFcy9wZfV7MxIQCBYACOGF67RV3smVoFvgoe6CoYQH6rmT1cPe9ehWdSmt/7WqzI/F20M9DdjSgC0F2DKIR4dmWppOkpaHRvEMvU3bekhza6rjQcXxqzBcJr4IKwqb2LTzJzP/wvE8z1kQ35s3TIpjgCSZR8gF1NKj4kRLkueh+ttUwLqKdyS8Q6IfxWw4TBs/f7j7q3IXEjTzydCdLTrgQc+rFy3mzgsHyY/lOEvkLx3nkMzIt97RVJ/Rozt463os9J6tQ9Hc78uHV5EfeOX8w+zHMDsmeIYcf4AebrDPhYN7aJhJeCq7Ha7jRGjIe+yuxeeYokbgrjeu9GWE71+urQ7w8SEOzFreTzNr1Ye8n4u+mSqCJOPd12sjaMaT41PPCWfoQc7cJ88fDe96Z45au1fvgpc/Y7nXCMkuPDYDdpYZarakO9Ub7v+PcKJRoMT148GCm3unq+g7Ty4jAA91iMOJZURMp0aW2f/g3fjEWul/hU1+mxpKIt+Xt7EBSgbuPt8KsoG4ZM9UMU0G64oZAa9zVZSJssQGrCRjMgPqqQN3KAxzvrzj2pSHf8by8Nz75UG2aRdEX6l8bNW/w3XysdfGz4qJlaWiolQMhBbS4UrJ3tZ/1CvFTpKAkq7oJuP/Kqit7O4bJUzEwvIXAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3d823f80473dc390043b995b116d4308"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3d823f80473dc390043b995b116d4308"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3d823f80473dc390043b995b116d4308</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:42:19</sys_created_on>
+        <sys_id>29a233c0473dc390043b995b116d43c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:42:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3d823f80473dc390043b995b116d4308</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:42:19</sys_created_on>
+        <sys_id>a9a233c0473dc390043b995b116d43ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:42:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3d823f80473dc390043b995b116d4308"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3d823f80473dc390043b995b116d4308"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>urgent_request_escalation_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.state","label":"Trigger - Record Created➛Equipment Request Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_1800256_smart_0_equipment_request","column_name":"state","choices":[{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":-5.0,"label":"Pending","selected":false,"used":false,"image":"","rawLabel":"Pending","missing":false,"reference":false,"value":"-5"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":1.0,"label":"Open","selected":false,"used":false,"image":"","rawLabel":"Open","missing":false,"reference":false,"value":"1"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Work in Progress"}},"sequence":2.0,"label":"Work in Progress","selected":false,"used":false,"image":"","rawLabel":"Work in Progress","missing":false,"reference":false,"value":"2"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Complete"}},"sequence":3.0,"label":"Closed Complete","selected":false,"used":false,"image":"","rawLabel":"Closed Complete","missing":false,"reference":false,"value":"3"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Incomplete"}},"sequence":4.0,"label":"Closed Incomplete","selected":false,"used":false,"image":"","rawLabel":"Closed Incomplete","missing":false,"reference":false,"value":"4"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Closed Skipped"}},"sequence":5.0,"label":"Closed Skipped","selected":false,"used":false,"image":"","rawLabel":"Closed Skipped","missing":false,"reference":false,"value":"7"}],"usedInstances":{"f5f38f21-be15-44ab-ab33-060bc63fc30e":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Equipment Request Record","reference":"x_1800256_smart_0_equipment_request","reference_display":"Equipment Request","type":"reference","base_type":"reference","usedInstances":{"be609a56-1e1e-4e0c-8f80-71a0bfd9fdfc":["record"],"bd6cb98c-66a3-4eb5-8a54-a7b74d175c06":["record"],"539dfebf-2eb6-43fa-9d93-1d56cce629aa":["record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Urgent Request Escalation Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Urgent Request Escalation Flow">3d823f80473dc390043b995b116d4308</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>80d4bfc4473dc390043b995b116d4353</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:46</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_variable_value action="delete_multiple" query="document_key=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=80d4bfc4473dc390043b995b116d4353^sys_idNOT INc8d4bfc4473dc390043b995b116d4354"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>80d4bfc4473dc390043b995b116d4353</id>
+        <name>Urgent Request Escalation Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:46</sys_created_on>
+        <sys_id>c8d4bfc4473dc390043b995b116d4354</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:46</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c8d4bfc4473dc390043b995b116d4354"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=80d4bfc4473dc390043b995b116d4353^sys_idNOT IN94d4bfc4473dc390043b995b116d438f,c0d4bfc4473dc390043b995b116d4356"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</model>
+        <model_id>80d4bfc4473dc390043b995b116d4353</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_80d4bfc4473dc390043b995b116d4353</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>94d4bfc4473dc390043b995b116d438f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=94d4bfc4473dc390043b995b116d438f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</model>
+        <model_id>80d4bfc4473dc390043b995b116d4353</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_80d4bfc4473dc390043b995b116d4353</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:46</sys_created_on>
+        <sys_id>c0d4bfc4473dc390043b995b116d4356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c0d4bfc4473dc390043b995b116d4356"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=80d4bfc4473dc390043b995b116d4353^sys_idNOT INdcd4bfc4473dc390043b995b116d43dd"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>dcd4bfc4473dc390043b995b116d43dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYW2/iOBT+K1GediRGyoVr32ZoR1up20qU2X3oVpET22BtcBjHScuM+t/3ODdCLhQKdOhLVeyD/Z3Pn79zzMMv3Ucu8fULfYpcn+gdnXFJBEf+dLUkMCzVsMPRQs0tEMdIBmKlX0gRkY5ORbCYksXSRxKCKfJDGAwEJkK/MDt6jPyI3K/CawwrwfeTZbI19WwaPj875tAwrF7fCRdISMdwyI+ILReES0fAvySUEI1ZCPus/s6+dJWHaJMixJszHwvC9YuHx46+RAL2kwrLr8qUhOScjcy12zRFpqB61EMjixiebdqWBdCGXdPt265pYRsRw4C4Km2V1GQDe2teyLMkHBNcUFYjVhCE77i/KiLmcC4piQv0HLKfsPrQUHGUQFYeSeeKj07GVjrszQPmkbulZAFPR1Kc6WTgRwt+m+JXPBOKIl/mPMNIFMJ6ZKkgKxAZIno/D54m+YbfGE+yyyb9wEN+8QlJKZgbSRKqo6DMh0NxUm7CIBIJ+snV+G5y6fzzZTr+82riTK7up5Pr8fTqUn9J8nJ+RGrFFGGGxUnTeSnE8Y0RXx0gjxYuoOnooSfYUn7xJItzgb501qIfBxyzhJWa8L18KtwUfp79NuUbRqv2vdKOuf4jMStJ/d/IMGysZPBmRY/L2BNF9/sIYYJaFO3SkqLLnDSAlg30lPPepu1sZBdxdw3jN8k7c7a3qnsRYOJfrpfTYXI2A70zvoykYusJcRk6MnAQxk6JRxUKmF6Te5pbXfOvq11EHJZwihOqaz4hsmD0hoGrXjzAjb1X0kyO4TPYF83JS3aAcHqT7TCJuBbAycIfzYuEUPacWyK9XqBZRjks6BNPllRCv4flT3+xMGR8VkqiDUN2USoQit1BfFqecAolPBDL4zHtoH4kcYXbStl7uyfkZ5v4gWlS6hJqGQPlBqZhu9Q0BkYPUWwbhmeV/KAOsRW7rMjoJL6wnyuEiYD9HfRZJT4Db5Rv0E7iijeVmZOghJOZz/g40MwjQbMUtIqJ2nu5aCHWdPhyU7PbUjtyb4FwjOAbeFczVQE7uCb1gycw8MMd00XefzMRRBxXPUttoTGurSO0PzI6P53OPWkgyHY8mxHn5JvrQ8lljfjqZI5pU9MdkS4xwCht8Ei3Nxq5HrIoHfQHxDIrjrkG14j4QzjlK5KMmzTd5pqNcoqbVLiHXx4AsOadewM83DUzuTZ6Zjr3MdzxaU64A1CF47PkHV4xyZnPMMnnjusBta3j9a0/lg/cZEmp3elw5PXMwcAbwBsKXIB2iYvMrtVDo0HfHvYqLlCDtw26bGDrXV5W4SpMgLQ4xPd06rx+RDillEMipSpcB1d7Du1xsgRK9yyVWHVKWuI7gdBuA/75eh2n3ROonMlr+0RlfxdQ6ti1d0XlBnJea0MAyVcY30CimtsWzs7udVdRVLyZ64led6Q77I2o3exSdNTkUmuI7eDPvmvZ8VbFrfezqX3Z9VbEjZertd94g7Ar4ik3Ils6pWORYh6dFOt0pNgHd2f5DW190r4F7AeqgklrcsRSqCAQJ6Blh78MNJjQYE+NUS37pZRgzV1pck6AYR+6cthfU2AOtfYtlaeOrND3b8WVvgJqBRGGtaxhO79aV9HNe7zNCR6gXs9u6cpH1bd5E8xXsjj7yrf3TYqbLubW8rffutU1GwtgScibOtmxtB016+b6dljWjRXutawPr13bflloQHGmVenxf1+4vsOfIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=80d4bfc4473dc390043b995b116d4353^sys_idNOT IN10d4bfc4473dc390043b995b116d43db,58d4bfc4473dc390043b995b116d43d9,98d4bfc4473dc390043b995b116d43db"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
+        <action_type_parent display_value="Send Notification">7eda5d710f11101051218e8ebc767ec1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>10d4bfc4473dc390043b995b116d43db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <ui_id>bd6cb98c-66a3-4eb5-8a54-a7b74d175c06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WW207jMBCGX6XKdVPFSdqk3CEKEhILEoe9QShy7DG15BxwHA5b8e47TtI2pYUFdkHau3p8+uef+ZxeLxzJnT0n5DHnU0E8QQjxiDcmPokhhpRFkwj82Bk6Oc0AV2pgheY4vqeqtoHF4kADNcATMmK11pCb52ec57IqFX362S3DCJtLxXHe2bu+GTol1XiiAe3sLV5MvVeSoikoXHq+1PRSo3kq7ZgXrM5QVyKXwZNu56ybGRzPcAY3WTlk6MCjgZwD6hBUVTB0Mppzagr9tIpg0vwsV+vAXOamTTSjj5X8hTcHvl0nADNjnQmrYdIZ1IbFjBp6YXTNTK1XfhWSQdV6wkHQWpmDfqxdcFYaWeTtFkNTtdxdqDrLT1tHnNUBvXrUFYqA0iZqlePlmIW4mBcP50uRRzJvLOlSVAWjajWixmiZ1sbKWTi1vNzldhve7TcoaBZmtCxlfpuUuriXzX2oPhvdKhyMhCoeUGYlb/MRZTbVEVaCjo4wPmvCP6mWNu8feAxutnde5fKuhmPbR5x4UTD1mBv548ANPUbdNOapS1NfjMNwEk9S4jwPneqpOlC0qtaOYamSu9om3PrXOZU0ZjdOJ03D2c1My9Lso7x76Px5HnZsxeStRg78dd/2zlzz9ZiQ2PP88SSpMqpN4iVwV8uyMU7jT6jMNm2HyyWD89WSj+H3DtVL/C6bptudRUfgVuykv3dw2k50/Pkf5K9t3B34xd5/hF+X1t/zt+H1Jn4bbn8LfSxNU5HC1CUpY24YQezGPo1cGHssEH7geZH4BH1/Yi58u3t737O8MFJIRpsirqmDaEKCyPPCKOAMnw8vDNLpdJwSMuFh4E+3kbvStz3eBocVlqo5dbCvQH8cwHeksATwdDOH3Zl1JK552ATxvBfvOAze5rDF7jOfQSw23NtaQkalStq+egXOF7n9Y1BfU7JBLxUCmP2DIyQojg2YNHu+5JsqLoBqNj+yN9katqi+Qnq/lhvVxkcAL97Cv1/jCkzSyU8s0YkodEZt5Rol3/U+hFMCUeDH7nTi4/sAwdhNeRC4BN8LAArC51/zdb75DeTVknH7CgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=10d4bfc4473dc390043b995b116d43db"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>58d4bfc4473dc390043b995b116d43d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <ui_id>be609a56-1e1e-4e0c-8f80-71a0bfd9fdfc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVW2viQBj9KzLPISRGxfq26AoL3Rbs4ku3hEnmiw5MLp2LNSv+9/2STGLQ0rXQF1mfnO8yOed4jnk+EM7IjIyAef6dP4kDPwiGnjecjvxoEkT+kAUUwCcOyWgKOCkhziXD844KUxUOh7kEqoGFvhsbKSHTxyP2GVeFoOXajmEl3nLBsE9mzy8OKajEGzVIMjucta6FJGgEAkdXLaZzjLosqjPLY5MirpC3xXu7ubCdwY8FdnCpguN7DoG9howBAkmoUOCQlGaM6lyWZKalwQKSZo+ZKLuJLc90QzSle8X/4JNHXjWXADKLrQjdMbQCNeVkQTV9wptjbWSnV85jUI0mDBJqhJ73a83AY6F5njUrmkai3c6FSbOHRhHSXdD7PYxCEFBUPCvkDa3kaZu/rVqQS57VkliKIo+p6E5Ua8kjoys4BwICao1TWhQ824SFzHe8XkYoqbsReHATkb/hMxXfZC6NK9wuqkrdJdYXdXlNJa9I/MRrcPnoEFWquaBKnaighuGrqZA0xCyFsFahliCsnVAtx5IX+hs+agcW+NGxpo/GHzksvjsZqnfnyfj70J/i0ngSqpRKHXohvBpe1CJI/ApKX8bgezsyWHUjn8vFFajbXPyq3fA+CxuNi9p9f3fw0DRsMMZfFozpLQXD0rj5ZPwrD97ww3/cnpPqCKheFgrJc8l1+dt4XsD8S99fDnzO9Vdga12/5CCYegdsa3lIEZmGsAF/ZnvbHKxts3snfJn3/YlXf24oAf/Nq+HlL2bHgAwRCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=58d4bfc4473dc390043b995b116d43d9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>98d4bfc4473dc390043b995b116d43db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <ui_id>539dfebf-2eb6-43fa-9d93-1d56cce629aa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5afuyhpaQV9Q+2QJjGYYOOFIcuNb4s1Jw7+aOmq/vddJ06oKGJFQpPQ+hTfL59zek9yu6FS0DE9ApFmJ9koH2SDQT9N+8dH2Ww0mGV9MeAAGe3RkheAlQZybQSel1z5ENhsJga4A8GyJPfGQOm2W8wLaSvF1zexDCP5vVQC83R8e9ejFTc40YGh482z1KGQFJ+BwtKrFtNzjG5dhbPQuS8QF5Nt8Dx2TmOGfJliBpsCnCztUXh0UApAIHOuLPRowUvBnTZrOnbGYwBJi8tSrbuKe1m6hmjBH638jTcfpaFuDsgsjyJ0RxYFasLzKXf8GifnzptOLy1zsI0mAubcKzfZjTUFl5WTumxaHJ+ptlsrX5QXjSK0G7Dzf3iLIKAKPAPyhtb8+l6vrlqQZ7KsJYkUlc656k7cOSNn3gU4GwoKao0LXlWyXLDK6KWsmxFKkSwUHpK50iu808pFmfA84E5QVZ6cYXxah2+4kYHEVxyDzdsetWs7UdzaJyqoIXvwAUlDLFJgtQq1BKzehNCcG1m5U7xqCRH4theXfjZ8bcPyk6eF2pn5tPiPLDvGpuGI2YIbx1IGD15WtQgGH8G6fRt8bkvIVVfyNl8cgLr1xfd6G15mEa2xFzvf7SUXTSIaY/huxjj+SMaIND68M/7mh7T/6ht3Z5NqC9gdL6y0+cVKjYR/+jQdiFPv9CewqEn4MozJD7MIOx9tQbASn61WSxBkJR1uCMmGpJBl0Cwh34zURro18dXCcNw24jSZYETixGTfVf/6+rc59gBdW8eeSVDCviB0a1coqsCJNcI/s2xMkpuY7L5n7+bbbJTWvw/k3v/ms3b3BzWJNCrNCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=98d4bfc4473dc390043b995b116d43db"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=80d4bfc4473dc390043b995b116d4353^sys_idNOT IN5cd4bfc4473dc390043b995b116d43bb,94d4bfc4473dc390043b995b116d43d7"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">37c47fc4473dc390043b995b116d43e4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>5cd4bfc4473dc390043b995b116d43bb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <ui_id>d659e67b-6189-470b-a2ac-e26a3edf2922</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZbW/bNhD+K4I+e54oWXLsb0WyAAXadUiMfCkKgaIomxgtaRSV1Avy33ekqBfbsiOvTuGiBQIkOtLH5+6e58Rznu2slHkpi0X2rijYMrXnn7+MbJYqG/z9bLPYntuT2dTzr9Bk6jke8hwnChANgsk0iJIAT698e2SneE1hZ1wKLFmWhnKTUzA/Yl4qO/2ac0aYDOsNsBazIud482C2/GG2WJ0tZMV4LKiBlWMBp0gq7PnzztJQmBxHlMPWG3OGtahwHoCvf83hrIyR+vmDcXFdGzMRK0jIcUYQp6RpTAFNgnlBR/YapzGWmdg0FkFx/CnlrWHFUgn+bLX5a8H+hRMnjtqXUIiP0GqteQxN3ipzcoMlvpeiJLIUZmsFt6pfHXBfdo8VxwTlvIxaH3eUw/Ij7fMhzFqPD9T18RcVhKYSL3u95M1qjx/3BQod0wSXXF6fL0R0hhDdM4XoqRCr8n3K9dLc9hTvcMTr4ma8XKd/Vny1m4Q8HBNateXmdb2VBaCiuaKw4qQhaHK/yp7uav7dslRjNYs8I5g3T1hKwaJSqtI825TTNTgK1zjPWboMc5E9Mv1hCGM9XnJ4GCc8e4JDVfcZY6KAjEExeHwL9httfsCCqQR8BDfw4ZeRXWyKa46Lok0DyCP8p1RIqqSYGEKdQv0RIlgu3xFVQQNXFU03jihBcYACFE29wIXG4U1IQGgwoxQhPHOdtkF0qifZmopQt8oQAFP13KnzfoM7uZ8NgNXDOY3L0rgshcsywAZHYJqero62h52FuvtB26G/Lyr7GzRA7escHbCvZexr7CSJ/Sg6ARYVYUV7E5s+/A30c+V4nufMiO9NG6LGMaVJMo2QS1HLvopyLQfPK5gBOPYFcxSc0QIQlC51SrsaeN9YfyngJ1cATdDEJ4euntEeyXouBmg2dX5zEPxYjjNH/txx9iWBfOsjS3XWThXHAIi7t+MjqLdfEtv2D/tu6nvSBd6Rf+njO+gjJniCHP8A+dxgl2l7d+0wA8CKJB3F4ETqIHY0UptPk8cAhLU8FvqGJXZHBasDcXgwp4yY3gXKp5176rzvlqdvlIxokonu278xNFPZ8WHvlcPQSYe53zx2NVTsHbXq1Z2mACm9xJ5QIySb8Njo29lmONwS8fQGsv3NyyvdBCWuHx/U6tR7XYBvM7ANwHWoh+wPagOg/99JbXKBfeS7vIa/UXH9b8vRT6zEJPJ9uFYeYHzg7tK5ICsal/zMuhuAonO1hQpZckWtJOOQevXUQXUIrUlsy/Rtkd117EZk/hlF5rnbIiPrtAuuT3D37fIFCO/0+29yT7Egq1tGuSqxrsuP9v3iF8XyyneTacIKgLBQtvf1v1nUwgYiZKRresrE3wp8a3v5DxF4DNqwGQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fbc47fc4473dc390043b995b116d43e7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Urgent Request Escalation Flow">80d4bfc4473dc390043b995b116d4353</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>94d4bfc4473dc390043b995b116d43d7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <ui_id>f5f38f21-be15-44ab-ab33-060bc63fc30e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9lZRnQdASG41vgYMABdIEaIJc2kAYkZRNlCJVLnZcwf/eoRbbSFzUQXLszXyzvfc0A7dEe9d4Zx/0pbViocjs+1NEhAoY/m6JYGRGqgSq9IKmNM+meZYk2efztJzmZZqxHDjkJCIKao6ZVCsmnNCq6ICIrED6ELjV7ozqupHcBZgJ20jYPB6P0qWQzPCBTQMGezluyKx9ETqVnYSSS0ydj/TObjrk77zdpgm4dUaoxfC+Gbrcj6A2LLBKk4jwZ8cV48inAml5RGpQDJw2mx1iOLA7JffAUiiH7UhIfrbiNw7MJpOQWHGUSHkf3D2LwbUerq7AAVLx1HkzpNKlFpTb3hzGK/DSzQ+xPuGuCVL7EgelHKu19LW67R0huwbjR0LEWyTBm6A0UB90VPdLvf42srwWqnNlCEpNQe5e4NC70rvApyVc8hobFTU0DTpaNEavRFeMXOp4IfERV1KvcWjYzhhoIB6jsRBfI37VwY9gRFDxFdtgcU+zBCto0W0ytkObONlGxG7sXIK1e5HobvHLB4q95EFc0fsTSqgRjbvEySs+6NhGw2FcwKSapMnk+OqdT48s2MFNtO0cd8JxVqQx9Qbdc7F1CGy3n374JMlZ/vpUTit62wWdIOPVBR2X9pazyf5xNuGbnXg1SZL8P5t3n42wRb/sg7Zu+AdezVNY/X7mzmsqLFJ7CNiX8V8nBDa4XIIeQmttfgZRe2z7B8CUKYG/BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=80d4bfc4473dc390043b995b116d4353"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_80d4bfc4473dc390043b995b116d4353</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>5cd4bfc4473dc390043b995b116d4396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_80d4bfc4473dc390043b995b116d4353</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:47</sys_created_on>
+        <sys_id>9cd4bfc4473dc390043b995b116d4371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_80d4bfc4473dc390043b995b116d4353"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_80d4bfc4473dc390043b995b116d4353"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>3d823f80473dc390043b995b116d4308</sys_id>
+        <latest_snapshot>80d4bfc4473dc390043b995b116d4353</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=3d823f80473dc390043b995b116d4308^sys_idNOT INb0d4ffc4473dc390043b995b116d4307"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>3d823f80473dc390043b995b116d4308</plan_id>
+        <snapshot>80d4bfc4473dc390043b995b116d4353</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:51:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b0d4ffc4473dc390043b995b116d4307</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:51:49</sys_updated_on>
+        <trigger display_value="">b0d4ffc4473dc390043b995b116d4303</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=3d823f80473dc390043b995b116d4308"/>
+</record_update>

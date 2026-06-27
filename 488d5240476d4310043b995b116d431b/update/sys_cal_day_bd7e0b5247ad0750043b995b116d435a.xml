@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_cal_day">
+    <sys_cal_day action="INSERT_OR_UPDATE">
+        <day_of_week>1</day_of_week>
+        <end_time1>1970-01-01 16:01:59</end_time1>
+        <end_time2/>
+        <parent_id display_value="Weekly Monday 8 AM">a44e8f5247ad0750043b995b116d437c</parent_id>
+        <start_time1>1970-01-01 16:00:00</start_time1>
+        <start_time2/>
+        <sys_class_name>sys_cal_day</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 17:35:06</sys_created_on>
+        <sys_id>bd7e0b5247ad0750043b995b116d435a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_cal_day_bd7e0b5247ad0750043b995b116d435a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 17:35:06</sys_updated_on>
+    </sys_cal_day>
+</record_update>

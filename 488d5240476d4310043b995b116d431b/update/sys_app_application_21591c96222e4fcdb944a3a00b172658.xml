@@ -1,16 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_application">
-  <sys_app_application action="INSERT_OR_UPDATE">
-    <sys_id>21591c96222e4fcdb944a3a00b172658</sys_id>
-    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
-    <sys_update_name>sys_app_application_21591c96222e4fcdb944a3a00b172658</sys_update_name>
-    <active>true</active>
-    <category/>
-    <description>Hospital equipment and staff request management</description>
-    <device_type>browser</device_type>
-    <hint>Hospital equipment and staff request management</hint>
-    <name/>
-    <order>100</order>
-    <roles>x_1800256_smart_0.hosp_doctor,x_1800256_smart_0.hosp_nurse,x_1800256_smart_0.hosp_technician,x_1800256_smart_0.hosp_ward_manager,x_1800256_smart_0.admin</roles>
-    <title>Smart Hospital Operations Hub</title>
-  </sys_app_application>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description>Hospital equipment and staff request management</description>
+        <device_type>browser</device_type>
+        <hint>Hospital equipment and staff request management</hint>
+        <name/>
+        <order>100</order>
+        <roles>x_1800256_smart_0.hosp_doctor,x_1800256_smart_0.hosp_nurse,x_1800256_smart_0.hosp_technician,x_1800256_smart_0.hosp_ward_manager,x_1800256_smart_0.admin</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 16:51:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>21591c96222e4fcdb944a3a00b172658</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Smart Hospital Operations Hub</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_app_application_21591c96222e4fcdb944a3a00b172658</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 16:51:22</sys_updated_on>
+        <title>Smart Hospital Operations Hub</title>
+        <view_name/>
+    </sys_app_application>
 </record_update>

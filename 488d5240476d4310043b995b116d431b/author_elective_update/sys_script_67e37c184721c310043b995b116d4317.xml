@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1800256_smart_0_staff_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Auto Assign Staff Request to Ward Manage</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    // Find ward manager user
+    var grUser = new GlideRecord('sys_user_has_role');
+    grUser.addQuery('role.name', 'hosp_ward_manager');
+    grUser.setLimit(1);
+    grUser.query();
+
+    if (grUser.next()) {
+        current.assigned_to = grUser.user;
+    }
+
+    // If Code Red — set priority to Critical automatically
+    if (current.u_patient_condition == 'code_red') {
+        current.u_is_urgent = true;
+        current.priority = 1;
+        gs.addInfoMessage(
+            'CODE RED detected. Request escalated to Critical priority.'
+        );
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 01:14:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>67e37c184721c310043b995b116d4317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Assign Staff Request to Ward Manage</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_script_67e37c184721c310043b995b116d4317</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 01:14:44</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=67e37c184721c310043b995b116d4317"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</application>
+        <file_path/>
+        <instance_id>bb3702863b54ae5c677f04e0b5e45a3a</instance_id>
+        <instance_name>dev300018</instance_name>
+        <name>sys_script_67e37c184721c310043b995b116d4317</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_1800256_smart_0_staff_request&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Auto Assign Staff Request to Ward Manage&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    // Find ward manager user
+    var grUser = new GlideRecord('sys_user_has_role');
+    grUser.addQuery('role.name', 'hosp_ward_manager');
+    grUser.setLimit(1);
+    grUser.query();
+
+    if (grUser.next()) {
+        current.assigned_to = grUser.user;
+    }
+
+    // If Code Red — set priority to Critical automatically
+    if (current.u_patient_condition == 'code_red') {
+        current.u_is_urgent = true;
+        current.priority = 1;
+        gs.addInfoMessage(
+            'CODE RED detected. Request escalated to Critical priority.'
+        );
+    }
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-14 01:14:44&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;67e37c184721c310043b995b116d4317&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto Assign Staff Request to Ward Manage&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0"&gt;488d5240476d4310043b995b116d431b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Hospital Operations Hub"&gt;488d5240476d4310043b995b116d431b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_67e37c184721c310043b995b116d4317&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-14 01:14:44&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=67e37c184721c310043b995b116d4317"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>2066559999</payload_hash>
+        <record_name>Auto Assign Staff Request to Ward Manage</record_name>
+        <reverted_from/>
+        <source>d48d5240476d4310043b995b116d4330</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 01:14:45</sys_created_on>
+        <sys_id>4e94f0984721c310043b995b116d432a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec3b2089e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 01:14:45</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>8a94f0987c21c310e654fb5c69c2ce29</update_guid>
+        <update_guid_history>8a94f0987c21c310e654fb5c69c2ce29:2066559999</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 15:02:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>10147aef0315460286e9fe6411fb1324</sys_id>
+        <sys_metadata>67e37c184721c310043b995b116d4317</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Assign Staff Request to Ward Manage</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_parent display_value="Staff Request">63a034504721c310043b995b116d43e7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_scope_delete display_value="">78b1e2de1bcd4824835dc19e2062dfe4</sys_scope_delete>
+        <sys_update_name>sys_script_67e37c184721c310043b995b116d4317</sys_update_name>
+        <sys_update_version display_value="sys_script_67e37c184721c310043b995b116d4317">4e94f0984721c310043b995b116d432a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 15:02:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

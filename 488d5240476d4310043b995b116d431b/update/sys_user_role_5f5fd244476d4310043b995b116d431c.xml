@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Can raise and view equipment requests</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>8GplY1/fzWKS4P6Su+AWqzZREf5fAVqoIpA33nevzM0=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1800256_smart_0.hosp_nurse</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>hosp_nurse</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:23:18</sys_created_on>
+        <sys_id>5f5fd244476d4310043b995b116d431c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1800256_smart_0.hosp_nurse</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_user_role_5f5fd244476d4310043b995b116d431c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:23:18</sys_updated_on>
+    </sys_user_role>
+</record_update>

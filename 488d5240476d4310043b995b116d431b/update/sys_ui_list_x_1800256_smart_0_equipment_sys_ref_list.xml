@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1800256_smart_0_equipment" version="2" view="sys_ref_list">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>equipment_name</element>
+            <list_id display_value="x_1800256_smart_0_equipment" element="NULL" name="x_1800256_smart_0_equipment" parent="NULL" relationship="NULL" sys_domain="global" view="af3ba242183232108bb255f46a373a79">f751f0c6b3aa413288133e21c1522a53</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-19 11:20:44</sys_created_on>
+            <sys_id>c52d53c36bb84287a2311df1d10d1975</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-19 11:20:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>equipment_type</element>
+            <list_id display_value="x_1800256_smart_0_equipment" element="NULL" name="x_1800256_smart_0_equipment" parent="NULL" relationship="NULL" sys_domain="global" view="af3ba242183232108bb255f46a373a79">f751f0c6b3aa413288133e21c1522a53</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-19 11:20:44</sys_created_on>
+            <sys_id>057cd3cd1fdb485297766b92b1b65e44</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-19 11:20:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>status</element>
+            <list_id display_value="x_1800256_smart_0_equipment" element="NULL" name="x_1800256_smart_0_equipment" parent="NULL" relationship="NULL" sys_domain="global" view="af3ba242183232108bb255f46a373a79">f751f0c6b3aa413288133e21c1522a53</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-19 11:20:44</sys_created_on>
+            <sys_id>d435598ab45646099a4a562219e0ad37</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-19 11:20:44</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1800256_smart_0_equipment</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-19 11:20:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f751f0c6b3aa413288133e21c1522a53</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1800256_smart_0_equipment</sys_name>
+            <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+            <sys_update_name>sys_ui_list_x_1800256_smart_0_equipment_sys_ref_list</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-19 11:20:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Reference List" name="sys_ref_list">af3ba242183232108bb255f46a373a79</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

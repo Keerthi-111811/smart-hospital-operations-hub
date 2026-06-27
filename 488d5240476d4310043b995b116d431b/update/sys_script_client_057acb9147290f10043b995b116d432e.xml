@@ -1,17 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_client">
-  <sys_script_client action="INSERT_OR_UPDATE">
-    <sys_id>057acb9147290f10043b995b116d432e</sys_id>
-    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
-    <sys_update_name>sys_script_client_057acb9147290f10043b995b116d432e</sys_update_name>
-    <active>true</active>
-    <applies_extended>false</applies_extended>
-    <description/>
-    <field/>
-    <global>true</global>
-    <isolate_script>true</isolate_script>
-    <messages/>
-    <name>Prefill Ward from User Department</name>
-    <script><![CDATA[function onLoad() {
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Prefill Ward from User Department</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
     
     // Only run on new records
     if (g_form.isNewRecord() === false) return;
@@ -27,9 +26,24 @@
     });
 }
 ]]></script>
-    <table>x_1800256_smart_0_equipment_request</table>
-    <type>onLoad</type>
-    <ui_type>10</ui_type>
-    <view/>
-  </sys_script_client>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:45:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>057acb9147290f10043b995b116d432e</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Prefill Ward from User Department</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_script_client_057acb9147290f10043b995b116d432e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 02:06:10</sys_updated_on>
+        <table>x_1800256_smart_0_equipment_request</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
 </record_update>

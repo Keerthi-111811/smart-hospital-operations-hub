@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4b6fa2c447ed4310043b995b116d4358" extends="task" label="Equipment Request" max_length="40" name="x_1800256_smart_0_equipment_request" type="collection">
+        <element label="Requested Equipment" max_length="32" name="requested_equipment" reference="x_1800256_smart_0_equipment" type="reference"/>
+        <element label="Reason" max_length="500" name="reason" type="string"/>
+        <element label="Requested By Ward" max_length="32" name="requested_by_ward" reference="cmn_department" type="reference"/>
+        <element default="False" label="Urgent Request" max_length="255" name="urgent_request" type="boolean"/>
+    </element>
+</database>

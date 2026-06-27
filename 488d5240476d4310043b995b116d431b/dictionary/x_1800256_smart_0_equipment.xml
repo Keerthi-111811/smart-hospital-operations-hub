@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="90312248476d4310043b995b116d43c3" label="Equipment" max_length="40" name="x_1800256_smart_0_equipment" type="collection">
+        <element choice="3" label="Equipment Type" max_length="40" name="equipment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Oxygen Cylinder" sequence="4" value="oxygen_cylinder"/>
+                <element inactive_on_update="false" label="Ventilator" sequence="0" value="ventilator"/>
+                <element inactive_on_update="false" label="ECG Machine" sequence="2" value="ecg_machine"/>
+                <element inactive_on_update="false" label="Defibrillator" sequence="3" value="defibrillator"/>
+                <element inactive_on_update="false" label="Wheelchair" sequence="1" value="wheelchair"/>
+            </choice>
+        </element>
+        <element label="Last Serviced Date" max_length="40" name="last_serviced_date" type="glide_date"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element choice="1" label="Ward Location" max_length="40" name="ward_location" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ward 3 Emergency" sequence="2" value="ward_3_emergency"/>
+                <element inactive_on_update="false" label="Storage Room" sequence="3" value="storage_room"/>
+                <element inactive_on_update="false" label="Ward 1 General" sequence="0" value="ward_1_general"/>
+                <element inactive_on_update="false" label="Ward 2 ICU" sequence="1" value="ward_2_icu"/>
+            </choice>
+        </element>
+        <element display="true" label="Equipment Name" mandatory="true" max_length="40" name="equipment_name" type="string"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" default="available" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Use" sequence="1" value="in_use"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+                <element inactive_on_update="false" label="Under Maintenance" sequence="2" value="under_maintenance"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

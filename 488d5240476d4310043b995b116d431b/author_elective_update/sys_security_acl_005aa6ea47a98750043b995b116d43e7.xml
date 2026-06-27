@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Read Staff Request - Own Ward</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1800256_smart_0_staff_request</name>
+        <operation display_value="read">read</operation>
+        <script><![CDATA[(function () {
+
+    // Admin can read all requests
+    if (gs.hasRole('x_1800256_smart_0.admin')) {
+        return true;
+    }
+
+    // Get the logged-in user's department (returns the department sys_id)
+    var userDept = gs.getUser().getRecord().getValue('department');
+
+    if (!userDept) {
+        return false;
+    }
+
+    // Allow only requests from the same department
+    return current.getValue('requested_by_ward') == userDept;
+
+})();]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 09:37:17</sys_created_on>
+        <sys_id>005aa6ea47a98750043b995b116d43e7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1800256_smart_0_staff_request</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_security_acl_005aa6ea47a98750043b995b116d43e7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 10:03:27</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</application>
+        <file_path/>
+        <instance_id>bb3702863b54ae5c677f04e0b5e45a3a</instance_id>
+        <instance_name>dev300018</instance_name>
+        <name>sys_security_acl_005aa6ea47a98750043b995b116d43e7</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_security_acl"&gt;&lt;sys_security_acl action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;admin_overrides&gt;true&lt;/admin_overrides&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;applies_to/&gt;&lt;condition/&gt;&lt;controlled_by_refs/&gt;&lt;decision_type&gt;allow&lt;/decision_type&gt;&lt;description&gt;Read Staff Request - Own Ward&lt;/description&gt;&lt;local_or_existing&gt;Existing&lt;/local_or_existing&gt;&lt;name&gt;x_1800256_smart_0_staff_request&lt;/name&gt;&lt;operation display_value="read"&gt;read&lt;/operation&gt;&lt;script&gt;&lt;![CDATA[(function () {
+
+    // Admin can read all requests
+    if (gs.hasRole('x_1800256_smart_0.admin')) {
+        return true;
+    }
+
+    // Get the logged-in user's department (returns the department sys_id)
+    var userDept = gs.getUser().getRecord().getValue('department');
+
+    if (!userDept) {
+        return false;
+    }
+
+    // Allow only requests from the same department
+    return current.getValue('requested_by_ward') == userDept;
+
+})();]]&gt;&lt;/script&gt;&lt;security_attribute/&gt;&lt;sys_class_name&gt;sys_security_acl&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-21 09:37:17&lt;/sys_created_on&gt;&lt;sys_id&gt;005aa6ea47a98750043b995b116d43e7&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;x_1800256_smart_0_staff_request&lt;/sys_name&gt;&lt;sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0"&gt;488d5240476d4310043b995b116d431b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Hospital Operations Hub"&gt;488d5240476d4310043b995b116d431b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_security_acl_005aa6ea47a98750043b995b116d43e7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-21 10:03:27&lt;/sys_updated_on&gt;&lt;type display_value="record"&gt;record&lt;/type&gt;&lt;/sys_security_acl&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>264713050</payload_hash>
+        <record_name>x_1800256_smart_0_staff_request</record_name>
+        <reverted_from/>
+        <source>d48d5240476d4310043b995b116d4330</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 10:03:27</sys_created_on>
+        <sys_id>87b03e6a47e98750043b995b116d43e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee9a298650000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 10:03:27</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>47b03e6a3de987505b8cb479861150e4</update_guid>
+        <update_guid_history>47b03e6a3de987505b8cb479861150e4:264713050,37ba662e00a987502eb19a1a78f547ea:-1004511900</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 09:47:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>3a28718ae819419cba206abf9033a8b9</sys_id>
+        <sys_metadata>005aa6ea47a98750043b995b116d43e7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1800256_smart_0_staff_request</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_parent display_value="x_1800256_smart_0_staff_request">2fa034504721c310043b995b116d43ec</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_scope_delete display_value="">78b1e2de1bcd4824835dc19e2062dfe4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_005aa6ea47a98750043b995b116d43e7</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_005aa6ea47a98750043b995b116d43e7">87b03e6a47e98750043b995b116d43e5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 09:47:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

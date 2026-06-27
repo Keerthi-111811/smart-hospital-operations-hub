@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="staff_type_needed" table="x_1800256_smart_0_staff_request" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>staff_type_needed</element>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>staff_type_needed</sys_name>
+            <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+            <sys_update_name>sys_choice_x_1800256_smart_0_staff_request_staff_type_needed</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Nurse</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>nurse</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Doctor</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>doctor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Surgeon</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>surgeon</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Anaesthetist</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>anaesthetist</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Physiotherapist</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>physiotherapist</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>ICU Specialist</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>icu_specialist</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cardiac Nurse</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>cardiac_nurse</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staff_type_needed</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Paramedic</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:09</sys_updated_on>
+            <value>paramedic</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

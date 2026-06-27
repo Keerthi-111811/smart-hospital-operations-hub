@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
-  <sys_ui_view action="INSERT_OR_UPDATE">
-    <sys_id>1b6016239d7046c597bfa99229390d44</sys_id>
-    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
-    <sys_update_name>sys_ui_view_1b6016239d7046c597bfa99229390d44</sys_update_name>
-    <name>sys_ref_list</name>
-    <title>Reference List</title>
-  </sys_ui_view>
-</record_update>

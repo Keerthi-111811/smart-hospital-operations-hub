@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Update Equipment Names</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[var equipmentNames = [
+    'Ventilator', 'Wheelchair', 'ECG Machine', 'Defibrillator', 
+    'Oxygen Cylinder', 'Blood Pressure Monitor', 'Pulse Oximeter',
+    'Infusion Pump', 'Syringe Pump', 'Cardiac Monitor',
+    'Ultrasound Machine', 'X-Ray Machine', 'MRI Scanner',
+    'CT Scanner', 'Nebulizer', 'Suction Machine',
+    'Patient Monitor', 'Weighing Scale', 'Thermometer',
+    'Glucometer'
+];
+
+var typeCounts = {};
+
+var eq = new GlideRecord('x_1800256_smart_0_equipment');
+eq.query();
+
+while(eq.next()){
+    if(!eq.u_equipment_name || eq.u_equipment_name == ''){
+        var randomIndex = Math.floor(Math.random() * equipmentNames.length);
+        var baseName = equipmentNames[randomIndex];
+        
+        if(!typeCounts[baseName]){
+            typeCounts[baseName] = 1;
+        } else {
+            typeCounts[baseName]++;
+        }
+        
+        eq.u_equipment_name = baseName + ' ' + typeCounts[baseName];
+        eq.update();
+    }
+}
+
+gs.info('All equipment names updated successfully');]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 12:23:48</sys_created_on>
+        <sys_id>57b0419447b50790043b995b116d43f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Equipment Names</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_script_fix_57b0419447b50790043b995b116d43f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 12:23:48</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

@@ -46,7 +46,7 @@
         <map_to_field>false</map_to_field>
         <mask_use_confirmation>false</mask_use_confirmation>
         <mask_use_encryption>false</mask_use_encryption>
-        <name>requested_ward</name>
+        <name>requested_by_ward</name>
         <no_auto_populate_also_request_for>false</no_auto_populate_also_request_for>
         <not_available_conversation>false</not_available_conversation>
         <order>400</order>
@@ -62,7 +62,7 @@
         <rec_price_if_checked>0</rec_price_if_checked>
         <record/>
         <record_producer_table>x_1800256_smart_0_equipment_request</record_producer_table>
-        <reference/>
+        <reference>cmn_department</reference>
         <reference_qual/>
         <reference_qual_condition/>
         <rich_text/>
@@ -84,18 +84,18 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-22 16:17:34</sys_created_on>
         <sys_id>e0bfcd0b47618b50043b995b116d4317</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_name>Requested Ward</sys_name>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>requested_by_ward</sys_name>
         <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
         <sys_policy/>
         <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
         <sys_update_name>item_option_new_e0bfcd0b47618b50043b995b116d4317</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-22 16:40:03</sys_updated_on>
+        <sys_updated_on>2026-06-25 07:40:53</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>
-        <type>3</type>
+        <type>8</type>
         <ui_page/>
         <unique>false</unique>
         <use_dynamic_default>false</use_dynamic_default>

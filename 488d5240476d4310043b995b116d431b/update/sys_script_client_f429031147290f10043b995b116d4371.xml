@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>urgent_request</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Set Critical Priority on Urgent</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    if (newValue == 'true' || newValue == '1') {
+        g_form.setValue('priority', '1');
+        g_form.showFieldMsg(
+            'urgent_request',
+            'Priority set to Critical. Request will bypass approval.',
+            'info'
+        );
+        g_form.setMandatory('reason', true);
+		alert('Mandatory set to true');
+    } else {
+        g_form.setValue('priority', '3');
+        g_form.setMandatory('reason', false);
+        g_form.hideFieldMsg('urgent_request');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:42:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f429031147290f10043b995b116d4371</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Set Critical Priority on Urgent</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_script_client_f429031147290f10043b995b116d4371</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 01:24:48</sys_updated_on>
+        <table>x_1800256_smart_0_equipment_request</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

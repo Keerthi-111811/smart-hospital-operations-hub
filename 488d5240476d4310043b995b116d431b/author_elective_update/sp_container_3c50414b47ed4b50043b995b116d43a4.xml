@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <aria_label/>
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Home - Container 1</name>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_page display_value="home">bc50414b47ed4b50043b995b116d439e</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 15:09:17</sys_created_on>
+        <sys_id>3c50414b47ed4b50043b995b116d43a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Home - Container 1</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sp_container_3c50414b47ed4b50043b995b116d43a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 15:09:17</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</application>
+        <file_path/>
+        <instance_id>bb3702863b54ae5c677f04e0b5e45a3a</instance_id>
+        <instance_name>dev300018</instance_name>
+        <name>sp_container_3c50414b47ed4b50043b995b116d43a4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Home - Container 1</name><order>1</order><semantic_tag/><sp_page display_value="home">bc50414b47ed4b50043b995b116d439e</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-22 15:09:17</sys_created_on><sys_id>3c50414b47ed4b50043b995b116d43a4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Home - Container 1</sys_name><sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package><sys_policy/><sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope><sys_update_name>sp_container_3c50414b47ed4b50043b995b116d43a4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-22 15:09:17</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>974367934</payload_hash>
+        <record_name>Home - Container 1</record_name>
+        <reverted_from/>
+        <source>d48d5240476d4310043b995b116d4330</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 15:09:17</sys_created_on>
+        <sys_id>f450414b47ed4b50043b995b116d43a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19eefe0f4480000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 15:09:17</sys_updated_on>
+        <type>Container</type>
+        <update_guid>b450414be4ed4b5075ccf8445bd327a7</update_guid>
+        <update_guid_history>b450414be4ed4b5075ccf8445bd327a7:974367934</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Home - Container 1">6b80494b47ed4b50043b995b116d439c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 15:10:17</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>0ed6b6400c3247e3811095abc14c17d9</sys_id>
+        <sys_metadata>3c50414b47ed4b50043b995b116d43a4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Home - Container 1</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_scope_delete display_value="">78b1e2de1bcd4824835dc19e2062dfe4</sys_scope_delete>
+        <sys_update_name>sp_container_3c50414b47ed4b50043b995b116d43a4</sys_update_name>
+        <sys_update_version display_value="sp_container_3c50414b47ed4b50043b995b116d43a4">f450414b47ed4b50043b995b116d43a8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 15:10:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

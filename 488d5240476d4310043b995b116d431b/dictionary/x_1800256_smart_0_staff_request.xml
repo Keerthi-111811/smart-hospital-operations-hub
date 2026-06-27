@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="63a034504721c310043b995b116d43e7" extends="task" label="Staff Request" max_length="40" name="x_1800256_smart_0_staff_request" type="collection">
+        <element choice="3" label="Patient Condition" max_length="40" name="patient_condition" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Post Surgery" sequence="3" value="post_surgery"/>
+                <element inactive_on_update="false" label="Code Red" sequence="2" value="code_red"/>
+                <element inactive_on_update="false" label="Stable" sequence="0" value="stable"/>
+                <element inactive_on_update="false" label="Critical" sequence="1" value="critical"/>
+                <element inactive_on_update="false" label="Under Observation" sequence="4" value="under_observation"/>
+            </choice>
+        </element>
+        <element label="Shift" max_length="40" name="shift" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Morning" sequence="0" value="morning"/>
+                <element inactive_on_update="false" label="Night" sequence="2" value="night"/>
+                <element inactive_on_update="false" label="Afternoon" sequence="1" value="afternoon"/>
+                <element inactive_on_update="false" label="Emergency" sequence="3" value="emergency"/>
+            </choice>
+        </element>
+        <element label="Specialization Needed" max_length="100" name="specialization_needed" type="string"/>
+        <element label="Requested By Ward" max_length="32" name="requested_by_ward" reference="cmn_department" type="reference"/>
+        <element label="Urgent Request" max_length="100" name="urgent_request" type="boolean"/>
+        <element choice="3" default="nurse" label="Staff Type Needed" max_length="255" name="staff_type_needed" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ICU Specialist" sequence="5" value="icu_specialist"/>
+                <element inactive_on_update="false" label="Doctor" sequence="1" value="doctor"/>
+                <element inactive_on_update="false" label="Physiotherapist" sequence="4" value="physiotherapist"/>
+                <element inactive_on_update="false" label="Paramedic" sequence="7" value="paramedic"/>
+                <element inactive_on_update="false" label="Anaesthetist" sequence="3" value="anaesthetist"/>
+                <element inactive_on_update="false" label="Cardiac Nurse" sequence="6" value="cardiac_nurse"/>
+                <element inactive_on_update="false" label="Surgeon" sequence="2" value="surgeon"/>
+                <element inactive_on_update="false" label="Nurse" sequence="0" value="nurse"/>
+            </choice>
+        </element>
+        <element default="1" label="Number of Staff" max_length="255" name="number_of_staff" type="integer"/>
+        <element label="Reason" max_length="100" name="reason" type="string"/>
+    </element>
+</database>

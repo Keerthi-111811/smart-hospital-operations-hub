@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1800256_smart_0_staff_request">x_1800256_smart_0_staff_request</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>STF</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 00:57:39</sys_created_on>
+        <sys_id>f7a074504721c310043b995b116d4331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>STF</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sys_number_f7a074504721c310043b995b116d4331</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 00:57:39</sys_updated_on>
+    </sys_number>
+</record_update>

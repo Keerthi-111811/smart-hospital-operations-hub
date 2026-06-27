@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="requested_ward" table="x_1800256_smart_0_staff_request" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>requested_ward</element>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:08</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>requested_ward</sys_name>
+            <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+            <sys_update_name>sys_choice_x_1800256_smart_0_staff_request_requested_ward</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:08</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>requested_ward</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ward 1 General</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:08</sys_updated_on>
+            <value>ward_1_general</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>requested_ward</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ward 2 ICU</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:08</sys_updated_on>
+            <value>ward_2_icu</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>requested_ward</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ward 3 Emergency</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:08</sys_updated_on>
+            <value>ward_3_emergency</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>requested_ward</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Storage Room</label>
+            <language>en</language>
+            <name>x_1800256_smart_0_staff_request</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 01:10:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 01:10:08</sys_updated_on>
+            <value>storage_room</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

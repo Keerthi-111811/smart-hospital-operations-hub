@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-06-27 05:24:09</sys_created_on>
+        <sys_id>165ae06447358790043b995b116d437e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x.1800256.hospital-operations-workspace.*.x_1800256_smart_0.admin</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_security_acl display_value="x.1800256.hospital-operations-workspace.*">9a5ae06447358790043b995b116d4361</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_165ae06447358790043b995b116d437e</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-06-27 05:24:09</sys_updated_on>
+        <sys_user_role display_value="x_1800256_smart_0.admin" name="x_1800256_smart_0.admin">508d5240476d4310043b995b116d433c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

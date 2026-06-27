@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_catalog">
+    <sc_catalog action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description/>
+        <desktop_continue_shopping/>
+        <desktop_home_page/>
+        <desktop_image/>
+        <editors/>
+        <enable_wish_list>false</enable_wish_list>
+        <manager/>
+        <sys_class_name>sc_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 16:56:17</sys_created_on>
+        <sys_id>92c8158f47a18b50043b995b116d4379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hospital Operations</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_update_name>sc_catalog_92c8158f47a18b50043b995b116d4379</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 16:56:17</sys_updated_on>
+        <title>Hospital Operations</title>
+    </sc_catalog>
+    <sys_translated_text action="delete_multiple" query="documentkey=92c8158f47a18b50043b995b116d4379"/>
+</record_update>

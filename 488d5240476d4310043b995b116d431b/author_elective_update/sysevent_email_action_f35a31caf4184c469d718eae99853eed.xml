@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_action">
+  <sysevent_email_action action="DELETE">
+    <sys_id>f35a31caf4184c469d718eae99853eed</sys_id>
+    <sys_scope display_value="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_scope>
+    <sys_update_name>sysevent_email_action_f35a31caf4184c469d718eae99853eed</sys_update_name>
+    <action_insert>true</action_insert>
+    <action_update>false</action_update>
+    <active>true</active>
+    <advanced_condition/>
+    <affected_field_on_event/>
+    <category>c97d83137f4432005f58108c3ffa917a</category>
+    <collection>x_1800256_smart_0_equipment_request</collection>
+    <condition>urgent_request=false^EQ</condition>
+    <content_type>text/html</content_type>
+    <default_digest>false</default_digest>
+    <default_interval/>
+    <description/>
+    <digest_from/>
+    <digest_html/>
+    <digest_reply_to/>
+    <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+    <digest_separator_text><![CDATA[--------------------------------------------------------------------------------
+]]></digest_separator_text>
+    <digest_subject/>
+    <digest_template/>
+    <digest_text/>
+    <digest_type>single</digest_type>
+    <digestable>false</digestable>
+    <enable_dynamic_translation>false</enable_dynamic_translation>
+    <event_name/>
+    <event_parm_1>false</event_parm_1>
+    <event_parm_2>false</event_parm_2>
+    <exclude_delegates>false</exclude_delegates>
+    <force_delivery>false</force_delivery>
+    <from/>
+    <generation_type>engine</generation_type>
+    <importance/>
+    <include_attachments>false</include_attachments>
+    <item>event.parm1</item>
+    <item_table/>
+    <mandatory>false</mandatory>
+    <message/>
+    <message_html><![CDATA[<p>A new equipment request has been submitted.</p><p>Request Number : ${number}<br>Requested By : ${opened_by.name}<br>Equipment : ${requested_equipment.equipment_name}<br>Ward : ${requested_by_ward}<br>Priority : ${priority}<br>Urgent : ${urgent_request}<br>Reason : ${reason}</p><p>Please log in to review and approve this request.</p>]]></message_html>
+    <message_list/>
+    <message_text/>
+    <name>Equipment Request Created - Ward Manager</name>
+    <omit_watermark>false</omit_watermark>
+    <order>100</order>
+    <push_message_only>false</push_message_only>
+    <recipient_fields/>
+    <recipient_groups/>
+    <recipient_users>bb47291447e5c310043b995b116d4327</recipient_users>
+    <reply_to/>
+    <send_self>true</send_self>
+    <sms_alternate/>
+    <style/>
+    <subject>New Equipment Request: ${number} - ${requested_equipment.equipment_name}</subject>
+    <subscribable>false</subscribable>
+    <sys_version>2</sys_version>
+    <template/>
+    <type>email</type>
+    <weight>0</weight>
+  </sysevent_email_action>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</application>
+        <file_path/>
+        <instance_id>bb3702863b54ae5c677f04e0b5e45a3a</instance_id>
+        <instance_name>dev300018</instance_name>
+        <name>sysevent_email_action_f35a31caf4184c469d718eae99853eed</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sysevent_email_action"&gt;
+  &lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;
+    &lt;sys_id&gt;f35a31caf4184c469d718eae99853eed&lt;/sys_id&gt;
+    &lt;sys_scope display_value="x_1800256_smart_0"&gt;488d5240476d4310043b995b116d431b&lt;/sys_scope&gt;
+    &lt;sys_update_name&gt;sysevent_email_action_f35a31caf4184c469d718eae99853eed&lt;/sys_update_name&gt;
+    &lt;action_insert&gt;true&lt;/action_insert&gt;
+    &lt;action_update&gt;false&lt;/action_update&gt;
+    &lt;active&gt;true&lt;/active&gt;
+    &lt;advanced_condition/&gt;
+    &lt;affected_field_on_event/&gt;
+    &lt;category&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;
+    &lt;collection&gt;x_1800256_smart_0_equipment_request&lt;/collection&gt;
+    &lt;condition&gt;urgent_request=false^EQ&lt;/condition&gt;
+    &lt;content_type&gt;text/html&lt;/content_type&gt;
+    &lt;default_digest&gt;false&lt;/default_digest&gt;
+    &lt;default_interval/&gt;
+    &lt;description/&gt;
+    &lt;digest_from/&gt;
+    &lt;digest_html/&gt;
+    &lt;digest_reply_to/&gt;
+    &lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;
+    &lt;digest_separator_text&gt;&lt;![CDATA[--------------------------------------------------------------------------------
+]]&gt;&lt;/digest_separator_text&gt;
+    &lt;digest_subject/&gt;
+    &lt;digest_template/&gt;
+    &lt;digest_text/&gt;
+    &lt;digest_type&gt;single&lt;/digest_type&gt;
+    &lt;digestable&gt;false&lt;/digestable&gt;
+    &lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;
+    &lt;event_name/&gt;
+    &lt;event_parm_1&gt;false&lt;/event_parm_1&gt;
+    &lt;event_parm_2&gt;false&lt;/event_parm_2&gt;
+    &lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;
+    &lt;force_delivery&gt;false&lt;/force_delivery&gt;
+    &lt;from/&gt;
+    &lt;generation_type&gt;engine&lt;/generation_type&gt;
+    &lt;importance/&gt;
+    &lt;include_attachments&gt;false&lt;/include_attachments&gt;
+    &lt;item&gt;event.parm1&lt;/item&gt;
+    &lt;item_table/&gt;
+    &lt;mandatory&gt;false&lt;/mandatory&gt;
+    &lt;message/&gt;
+    &lt;message_html&gt;&lt;![CDATA[&lt;p&gt;A new equipment request has been submitted.&lt;/p&gt;&lt;p&gt;Request Number : ${number}&lt;br&gt;Requested By : ${opened_by.name}&lt;br&gt;Equipment : ${requested_equipment.equipment_name}&lt;br&gt;Ward : ${requested_by_ward}&lt;br&gt;Priority : ${priority}&lt;br&gt;Urgent : ${urgent_request}&lt;br&gt;Reason : ${reason}&lt;/p&gt;&lt;p&gt;Please log in to review and approve this request.&lt;/p&gt;]]&gt;&lt;/message_html&gt;
+    &lt;message_list/&gt;
+    &lt;message_text/&gt;
+    &lt;name&gt;Equipment Request Created - Ward Manager&lt;/name&gt;
+    &lt;omit_watermark&gt;false&lt;/omit_watermark&gt;
+    &lt;order&gt;100&lt;/order&gt;
+    &lt;push_message_only&gt;false&lt;/push_message_only&gt;
+    &lt;recipient_fields/&gt;
+    &lt;recipient_groups/&gt;
+    &lt;recipient_users&gt;bb47291447e5c310043b995b116d4327&lt;/recipient_users&gt;
+    &lt;reply_to/&gt;
+    &lt;send_self&gt;true&lt;/send_self&gt;
+    &lt;sms_alternate/&gt;
+    &lt;style/&gt;
+    &lt;subject&gt;New Equipment Request: ${number} - ${requested_equipment.equipment_name}&lt;/subject&gt;
+    &lt;subscribable&gt;false&lt;/subscribable&gt;
+    &lt;sys_version&gt;2&lt;/sys_version&gt;
+    &lt;template/&gt;
+    &lt;type&gt;email&lt;/type&gt;
+    &lt;weight&gt;0&lt;/weight&gt;
+  &lt;/sysevent_email_action&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>2102623957</payload_hash>
+        <record_name>Equipment Request Created - Ward Manager</record_name>
+        <reverted_from/>
+        <source>9fdf2f7947ed0350043b995b116d4313</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 06:43:55</sys_created_on>
+        <sys_id>38efaf7947ed0350043b995b116d43f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ede9f33d70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 06:43:55</sys_updated_on>
+        <type>Notification</type>
+        <update_guid>f4efaf79ceed035051a4ada124ff13f7</update_guid>
+        <update_guid_history>f4efaf79ceed035051a4ada124ff13f7:2102623957</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 15:12:44</sys_created_on>
+        <sys_db_object display_value="" name="sysevent_email_action">sysevent_email_action</sys_db_object>
+        <sys_id>8ff9374f9b754bad8b3f7dc29e724761</sys_id>
+        <sys_metadata>f35a31caf4184c469d718eae99853eed</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Equipment Request Created - Ward Manager</sys_name>
+        <sys_package display_value="Smart Hospital Operations Hub" source="x_1800256_smart_0">488d5240476d4310043b995b116d431b</sys_package>
+        <sys_parent display_value="Equipment Request">4b6fa2c447ed4310043b995b116d4358</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Hospital Operations Hub">488d5240476d4310043b995b116d431b</sys_scope>
+        <sys_scope_delete display_value="">78b1e2de1bcd4824835dc19e2062dfe4</sys_scope_delete>
+        <sys_update_name>sysevent_email_action_f35a31caf4184c469d718eae99853eed</sys_update_name>
+        <sys_update_version display_value="sysevent_email_action_f35a31caf4184c469d718eae99853eed">38efaf7947ed0350043b995b116d43f8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 15:12:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
